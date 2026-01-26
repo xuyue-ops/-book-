@@ -1,1 +1,10 @@
 布尔型问题
+import numpy as np
+X=np.array([[1,2],[5,10],[20,13]])
+print(X)
+y=X.flatten()
+y>15
+type(y)
+print(y)
+print(y>15)
+print(type(y))
