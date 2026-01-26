@@ -8,3 +8,4 @@ type(y)
 print(y)
 print(y>15)
 print(type(y))
+调用函数之后print不可以在return里面，调用不出来
