@@ -1,0 +1,5 @@
+import numpy as np
+x=np.array([1,2,3,4])
+print(x)
+print(np.ndim(x))
+print(x.shape(x))#错误，shape是数组的属性，不是函数，不需要（x）
